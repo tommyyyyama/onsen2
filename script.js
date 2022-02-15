@@ -5,14 +5,14 @@ const loadimg = document.querySelector("#loading img");
 let x=0;
 let flag=true;
 
-function loadrotate(){
-  if(flag){
-  x+=1;
-  loadimg.style.transform = "rotate("+x+"deg)";
-  requestAnimationFrame(loadrotate);
-  }
-}
-loadrotate();
+// function loadrotate(){
+//   if(flag){
+//   x+=1;
+//   loadimg.style.transform = "rotate("+x+"deg)";
+//   requestAnimationFrame(loadrotate);
+//   }
+// }
+// loadrotate();
 
 document.ready =()=>{
   loading.style.display = "block";
@@ -130,8 +130,8 @@ eigyou.innerHTML = year+"年"+month+"月"+date+"日"+week[weeknum]+"曜日<br>�
     window.addEventListener('scroll', function(){
         if(250<window.scrollY){
           for(let i=0;i<caption.length;i++){
-          caption[i].style.opacity="1";
-        }
+          caption[i].style.filter="blur(0px)";
+          }
       }
     });
 }());
@@ -207,6 +207,78 @@ Qtri.onclick=()=>{
 }
 }());
 
+//水滴波紋アニメーション
+(function(){
+const ripples = document.querySelectorAll(".ripples_div");
+const caption = document.querySelectorAll("#caption *");
+console.log(caption);
+
+function ripmovecap(i){
+  let xi=0;
+  function ripm(){
+  switch(xi){
+  case 0:
+   caption[i].style.border = "1px solid rgba(255,255,255,1)";
+   // caption[i].style.transform = "rotate(0deg)";
+   xi++;
+   break;
+  case 1:
+   caption[i].style.border = "1px solid rgba(255,255,255,0)";
+   // caption[i].style.transform = "rotate(5deg)";
+   xi++;
+   break;
+  default:
+   caption[i].style.border = "1px solid rgba(255,255,255,0)";
+   // caption[i].style.transform = "rotate(-5deg)";
+   xi=0;
+   break;
+  }
+  setTimeout(ripm,((i+1)*500));
+  }
+  ripm();
+}
+
+ripmovecap(0);
+ripmovecap(4);
+ripmovecap(7);
 
 
+function ripmove(i){
+  let xi=0;
+  function ripm(){
+  switch(xi){
+  case 0:  
+   ripples[i].style.width = "0vw";
+   ripples[i].style.height = "0vw";
+   ripples[i].style.opacity = "1";
+   xi++;
+   break;
+  case 1:
+   ripples[i].style.opacity = "0";
+   ripples[i].style.width = "50vw";
+   ripples[i].style.height = "50vw";
+   xi++;
+   break;
+  case 2:
+   ripples[i].style.opacity = "0";
+   ripples[i].style.display = "none";
+   xi++;
+   break;
+  default:
+   ripples[i].style.display = "block";
+   ripples[i].style.width = "0vw";
+   ripples[i].style.height = "0vw";
+   ripples[i].style.opacity = "0";
+   xi=0;
+   break;
+  }
+  setTimeout(ripm,((i+1)*4000));
+  }
+  ripm();
+}
 
+ripmove(0);
+ripmove(1);
+ripmove(2);
+ripmove(3);
+}());

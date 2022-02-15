@@ -2,6 +2,7 @@
 
 body{
   font-family: “STKaiti”,"Hragino Mincho Pro","ヒラギノ明朝 pro W3","Yu Mincho",游明朝,YuMincho,游明朝体,"MS PMincho","MS　P明朝",serif;
+  font-size:1vw;
 }
 
 body,header,div,main,section,ul,li,h1,h2,h3,img,p,footer{
@@ -211,6 +212,7 @@ nav a:hover{
 }
 
 #eigyou{
+  font-size: 1vw;
   display: block;
   padding-top: 2vh;
   width:25vw;
@@ -232,12 +234,16 @@ nav a:hover{
   position:relative;
 }
 #caption *{
-  opacity: 0;
-  transition-duration: 8s;
+  transition-duration: 6s;
+  filter:blur(20px);
 }
-#caption>p>img{
-  width:100%;
-  height:80vh;
+#caption>p>img:nth-child(1){
+  width:60vw;
+  height:40vw;
+}
+#caption>p>img:nth-child(2){
+  width:80vw;
+  height:40vw;
 }
 #caption>p{
   color:white;
@@ -274,15 +280,7 @@ nav a:hover{
   position:absolute;
   z-index:3;
 }
-#caption>p:nth-child(4){
-  padding: 2vw;
-  width:30%;
-  left:8vw;
-  top:120vh;
-  position:absolute;
-  z-index:1;
-}
-#caption>p:nth-child(5){/*img*/
+#caption>p:nth-child(4){/*img*/
   width:60%;
   left:37vw;
   top:150vh;
@@ -290,6 +288,44 @@ nav a:hover{
   z-index:2;
   overflow: hidden;
 }
+#caption>p:nth-child(5){
+  padding: 2vw;
+  width:30%;
+  left:8vw;
+  top:120vh;
+  position:absolute;
+  z-index:1;
+}
+#ripples_div{
+  transition-duration: 1s;
+  position:relative;
+}
+#ripples_div div{
+  opacity: 0.5;
+  position:absolute;
+  border:1px solid white;
+}
+#ripples1{
+  border-radius: 50%;
+  top:10vh;
+  right:5vw;
+}
+#ripples2{
+  border-radius: 50%;
+  top:70vh;
+  left:20vw;
+}
+#ripples3{
+  border-radius: 50%;
+  top:130vh;
+  right:10vw;
+}
+#ripples4{
+  border-radius: 50%;
+  top:190vh;
+  left:10vw;
+}
+
 
 h3{
   font-family: 'TsukuARdGothic-Regular',sans-serif;
@@ -300,14 +336,29 @@ h3{
   position: fixed;
   top:15vh;
   width:100vw;
-  height:70vh;
+  height:85vh;
   background:rgba(255,255,255,0.9);
   color:navy;
   z-index:1000;
   left:100vw;
   filter:blur(10px);
   transition-duration: 1s;
+  overflow: scroll;
 }
+#newsview img{
+  width:20vw;
+  height:20vw;
+  margin:4vh auto;
+}
+#newsview p{
+  width:80vw;
+  margin:0 auto;
+}
+#newsview svg{
+  height:4vw;
+  width:4vw;
+}
+
 #news svg{
   position:absolute;
   right:2vw;
@@ -318,6 +369,7 @@ h3{
   overflow: hidden;
   background: lightgray;
   height: auto;
+  z-index:11;
 }
 #news>h3{
   text-align: center;
@@ -337,8 +389,10 @@ h3{
   list-style: none;
 }
 #news li{
+  width:22vw;
   margin: 2vw;
   cursor: pointer;
+  font-size: 1vw;
 }
 #news p{
   margin-bottom: 1vw;
@@ -439,6 +493,7 @@ h3{
   margin:0 auto;
 }
 #fecilities>div p{
+  font-size: 1vw;
   position: absolute;
   display: block;
 }
@@ -494,6 +549,7 @@ h3{
   flex-direction: column;
   justify-content: space-between;
   margin-bottom: 6vw;
+  font-size: 1vw;
 }
 #access iframe{
   width:75vw;
@@ -545,6 +601,7 @@ h3{
   width:85vw;
   text-align: center;
   margin:0 auto;
+  font-size:1.5vw;
 }
 #question p{
   padding-bottom: 1vw;
@@ -585,11 +642,17 @@ footer a:hover{
   transition-duration: 1s;
 }
 footer a{
+  font-size: 1vw;
   color:skyblue;
   line-height: 4vw;
   text-decoration:none; 
 }
 footer p{
+  font-size: 1vw;
   color:white;
   line-height: 4vw;
+}
+footer iframe{
+  width:30vw;
+  height:40vh;
 }
