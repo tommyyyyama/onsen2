@@ -10,7 +10,7 @@ body,header,div,main,section,ul,li,h1,h2,h3,img,p,footer{
 }
 img{
   border:0;
-  vertical-align: bottom;
+  vertical-align: top;
 }
 h2{
   font-weight:normal;
@@ -162,19 +162,19 @@ nav a:hover{
 }
 
 .text{
-  filter: drop-shadow(0 0 1rem gray);
-  opacity:0.8;
-  text-align: center;
-  color: white;
+  z-index:4;
   position: absolute;
+  top:6vh;
+  left:25vw;
   width:50vw;
   height:30vh;
-  top:8vh;
-  left:25vw;
-  z-index:4;
+  text-align: center;
+  color: white;
   display: flex;
   flex-direction: column;
   justify-content: center;
+  filter: drop-shadow(0 0 1rem gray);
+  opacity:0.8;
 }
 .text h1 img{
   width:50vw;
@@ -214,7 +214,7 @@ nav a:hover{
 }
 #eigyou{
   font-size:1vw;
-  line-height:6vw;
+  line-height:4vw;
   display: block;
   padding:1vh;
   width:33vw;
@@ -239,6 +239,7 @@ nav a:hover{
 #caption>p>img{
   width:100%;
   height:auto;
+  aspect-ratio:4/3;
 }
 #caption>p{
   color:white;
@@ -257,6 +258,7 @@ nav a:hover{
   line-height: 10vw;
   z-index:5;
   width:90vw;
+  height:auto;
   margin:0 auto;
   margin-bottom: 12vh;
 }
@@ -264,7 +266,7 @@ nav a:hover{
   z-index:4;
   height:50vh;
   overflow: hidden;
-  border-radius:25%;
+  border-radius:0%;
   border:0;
 }
 #caption>p:nth-child(3){
@@ -279,7 +281,7 @@ nav a:hover{
 #caption>p:nth-child(4){/*img*/
   z-index:2;
   overflow: hidden;
-  border-radius:25%;
+  border-radius:0%;
   border:0;
   padding-bottom:0;
 }
@@ -339,10 +341,10 @@ h3{
   left:100vw;
   filter:blur(10px);
   transition-duration: 1s;
+  overflow: scroll;
 }
 #newsview img{
-  width:30vw;
-  height: 30vw;
+  width:60vw;
   margin:4vh auto;
 }
 #newsview p{
@@ -583,17 +585,17 @@ h3{
   right:3vw;
   top:-1.5vh;
 }
-#question form{
+#question table{
   color:navy;
-  width:50vw;
+  width:95vw;
   text-align: center;
   margin:0 auto;
 }
-#question p{
-  display: flex;
-  flex-wrap: wrap;
-  flex-direction: column;
-  padding-bottom: 1vw;
+#question textarea{
+  text-align: center;
+}
+#question th,td{
+  padding: 1vh 0;
 }
 #question *{
   margin-bottom: 1vh;

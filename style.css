@@ -2,9 +2,7 @@
 
 body{
   font-family: “STKaiti”,"Hragino Mincho Pro","ヒラギノ明朝 pro W3","Yu Mincho",游明朝,YuMincho,游明朝体,"MS PMincho","MS　P明朝",serif;
-  font-size:1vw;
 }
-
 body,header,div,main,section,ul,li,h1,h2,h3,img,p,footer{
   margin:0;
   padding:0;
@@ -13,50 +11,44 @@ img{
   border:0;
   vertical-align: bottom;
 }
+
+
 h2{
+  z-index:5;
+  position:absolute;
+  left:90vw;
+  text-align: center;
+  -ms-writing-mode:vertical-rl;
+  -webkit-writing-mode:vertical-rl;
+  writing-mode: vertical-rl;
+  border:1px solid white;
+  border-radius: 50%;
   font-weight:normal;
   color:navy;
   line-height: 6vw;
   letter-spacing: 2vw;
-  border:1px solid white;
-  border-radius: 50%;
-  -ms-writing-mode:vertical-rl;
-  -webkit-writing-mode:vertical-rl;
-  writing-mode: vertical-rl;
-  text-align: center;
   font-size: 3vw;
-  position:absolute;
-  left:90vw;
-  z-index:5;
 }
 h3{
   font-weight: normal;
-  font-family:“STKaiti”, “ヒラギノ明朝 Pro W3”, “Hiragino Mincho Pro”, serif;
-}
-header {
-  background:lightgray;
-  width: 100%;
-  height: 100vh;
-  overflow: hidden;
-  position:relative;
-  z-index: 10;
 }
 section{
-  padding-top:6vw;
-  position:relative;
   z-index: 10;
+  position:relative;
+  padding-top:6vw;
   width: 100%;
   height: auto;
 }
 
+
 #loading{
+  z-index:1000;
+  display:block;
   position:fixed;
   width:100vw;
   height:100vh;
   background:lightgray;
   color:white;
-  z-index:1000;
-  display:block;
 }
 #loading img{
   width:20vw;
@@ -64,12 +56,13 @@ section{
 }
 #loading p{
   text-align: center;
+  margin:0 auto;
+  padding:24vh;
   vertical-align: middle;
   width:20vw;
   height:25vw;
-  margin:0 auto;
-  padding:24vh;
 }
+
 #logo{
   position:fixed;
   z-index:100;
@@ -80,14 +73,14 @@ section{
   width:10vw;
 }
 #menubtn{
+  z-index:101;
+  position:fixed;
+  top:0.5vh;
+  left:92.5vw;
   width:6vw;
   height:6vw;
   min-width:40px;
   min-height:40px;
-  position:fixed;
-  top:0.5vh;
-  left:92.5vw;
-  z-index:101;
   cursor: pointer;
 }
 #menubtn path,g{
@@ -96,28 +89,30 @@ section{
 #menubtn path{
   opacity:0.7;
 }
+
+
 nav{
+  z-index: 0;
+  position:fixed;
   width: 100%;
   height: 100vh;
   background: linear-gradient(gray,lightgray);
-  z-index: 0;
-  position:fixed;
   opacity:0;
   transition-duration: 0.5s;
 }
 nav>ul{
-  height:100vh;
-  list-style: none;
   display: flex;
   flex-direction: column;
   justify-content: space-evenly;
   position:relative;
+  height:100vh;
+  list-style: none;
 }
 nav>ul>li{
-  opacity:0;
-  font-size:2vw;
-  width:95vw;
   position:relative;
+  width:95vw;
+  font-size:2vw;
+  opacity:0;
   transition-duration: 3s;
 }
 nav>ul>li>a{
@@ -143,7 +138,15 @@ nav a:hover{
   transition-duration: 0.5s;
 }
 
-.toppic{
+header {
+  z-index: 10;
+  position:relative;
+  width: 100%;
+  height: 100vh;
+  background:lightgray;
+  overflow: hidden;
+}
+.toppic{/*トップスライド画像*/
   position:relative;
   width:100vw;
   height:100vh;
@@ -162,20 +165,19 @@ nav a:hover{
   display: block;
 }
 
+
 .text{
-  filter: drop-shadow(0 0 1rem gray);
-  opacity:0.8;
-  text-align: center;
-  color: white;
-  position: absolute;
-  width:26vw;
-  height:20vh;
-  top:34vh;
-  left:37vw;
   z-index:4;
+  position: absolute;
   display: flex;
   flex-direction: column;
   justify-content: space-evenly;
+  width:26vw;
+  height:20vh;
+  text-align: center;
+  filter: drop-shadow(0 0 1rem gray);
+  opacity:0.8;
+  color: white;
 }
 .text h1 img{
   width:26vw;
@@ -184,31 +186,35 @@ nav a:hover{
   font-size: 1vw;
 }
 #headerbar a{
+  z-index: 50;
+  display: block;
+  padding:2vw;
+  width:6vw;
+  height:6vw;
+  border-radius: 50%;
   font-size:1vw;
   text-align: center;
-  display: block;
   color:white;
   text-decoration:none;
   opacity:1;
   background:gray;
-  width:6vw;
-  height:6vw;
-  padding:2vw;
-  border-radius: 50%;
-  z-index: 50;
 }
 #pricebtn{
+  font-size: 1vw;
   line-height:2vw;
   position: absolute;
   right:2vw;
   bottom:12vw;
+  overflow: hidden;
 }
 #accessbtn{
+  font-size: 1vw;
   line-height:1.5vw;
   vertical-align: middle;
   position: absolute;
   right:2vw;
   bottom:1vw;
+  overflow: hidden;
 }
 
 #eigyou{
@@ -228,7 +234,7 @@ nav a:hover{
 }
 
 #caption{
-  height:250vh;
+  height:200vh;
   background:linear-gradient(lightgray,navy);
   background-blend-mode: screen;
   position:relative;
@@ -248,7 +254,7 @@ nav a:hover{
 #caption>p{
   color:white;
   display: block;
-  line-height:10vh;
+  line-height:8vh;
   font-size:1.2vw;
   border:1px solid lightgray;
   border-radius: 50%;
@@ -259,15 +265,16 @@ nav a:hover{
   writing-mode: vertical-rl;
   text-align: center;
   color:navy;
-  font-size: 3.2vw;
+  font-size: 36px;
   position:absolute;
-  left:66vw;
+  right:20vw;
   z-index:5;
 }
 #caption>p:nth-child(2){/*img*/
   width:50vw;
-  left:2vw;
-  top:30vh;
+  height:35vw;
+  left:5vw;
+  top:20vh;
   position:absolute;
   z-index:4;
   overflow: hidden;
@@ -275,15 +282,16 @@ nav a:hover{
 #caption>p:nth-child(3){
   padding: 2vw;
   width:30%;
-  left:52vw;
-  top:80vh;
+  right:10vw;
+  top:74vh;
   position:absolute;
   z-index:3;
 }
 #caption>p:nth-child(4){/*img*/
-  width:60%;
-  left:37vw;
-  top:150vh;
+  width:50vw;
+  height:35vw;
+  right:5vw;
+  top:120vh;
   position:absolute;
   z-index:2;
   overflow: hidden;
@@ -291,8 +299,8 @@ nav a:hover{
 #caption>p:nth-child(5){
   padding: 2vw;
   width:30%;
-  left:8vw;
-  top:120vh;
+  left:12vw;
+  top:96vh;
   position:absolute;
   z-index:1;
 }
@@ -308,22 +316,22 @@ nav a:hover{
 #ripples1{
   border-radius: 50%;
   top:10vh;
-  right:30vw;
+  right:20vw;
 }
 #ripples2{
   border-radius: 50%;
   top:50vh;
-  left:33vw;
+  left:34vw;
 }
 #ripples3{
   border-radius: 50%;
   top:90vh;
-  right:36vw;
+  right:26vw;
 }
 #ripples4{
   border-radius: 50%;
   top:130vh;
-  left:40vw;
+  left:30vw;
 }
 
 
@@ -347,12 +355,12 @@ h3{
 }
 #newsview img{
   width:20vw;
-  height:20vw;
   margin:4vh auto;
 }
 #newsview p{
   width:80vw;
   margin:0 auto;
+  flex-direction: column;
 }
 #newsview svg{
   height:4vw;
@@ -374,7 +382,9 @@ h3{
 #news>h3{
   text-align: center;
 }
-#news img{
+#news>ul>li>img{
+  display: block;
+  margin:0 auto;
   width:20vw;
   height:20vw;
   padding-bottom: 2vw;
@@ -468,13 +478,14 @@ h3{
 }
 #fecilities ul{
   width:58vw;
-  margin:0 auto;
+  margin:2vw auto 8vh auto;
   display: flex;
   flex-wrap: wrap;
   list-style: none;
   text-align: center;
   color:white;
-  margin-bottom: 8vh;
+
+
 }
 #fecilities li{
   font-size: 1vw;
@@ -520,6 +531,7 @@ h3{
 }
 #fecilities p{
   height:40vw;
+  line-height: 2vw;
 }
 
 
@@ -576,7 +588,7 @@ h3{
   display: flex;
   justify-content: center;
   height: 10vh;
-  padding: 1vh 0;
+  padding: 1vh 0 4vh 0;
 }
 #qtab>h2{
   width:50vw;
@@ -592,22 +604,28 @@ h3{
   padding-left: 2vw;
 }
 #question form{
+  width:80vw;
+  margin:0 auto;
+}
+#question table{
+  border-collapse: collapse;
   color:navy;
-  width:85vw;
+  width:75vw;
   text-align: center;
   margin:0 auto;
   font-size:1.5vw;
 }
-#question p{
-  padding-bottom: 1vw;
+#question th,td{
+  border:1px solid white;
 }
+
 footer{
   position:relative;
   z-index: 10;
   width: 100%;
-  height: 88vh;
+  height: auto;
   background: navy;
-  padding-top:4vw;
+  padding:6vw 0;
 }
 .footer_content{
   display: flex;
@@ -637,7 +655,7 @@ footer a:hover{
   transition-duration: 1s;
 }
 footer a{
-  font-size: 1vw;
+  font-size: 1.4vw;
   color:skyblue;
   line-height: 4vw;
   text-decoration:none; 

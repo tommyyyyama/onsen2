@@ -111,7 +111,7 @@ let month = day.getMonth()+1;
 let date = day.getDate();
 let weeknum =day.getDay();
 const week =["日","月","火","水","木","金","土"]; 
-eigyou.innerHTML = year+"年"+month+"月"+date+"日"+week[weeknum]+"曜日<br>本日の営業時間 / 9:00～23:00";
+eigyou.innerHTML = year+"年"+month+"月"+date+"日("+week[weeknum]+")<br>本日の営業時間<br>9:00～23:00";
 
 }());
 
@@ -271,10 +271,9 @@ function ripmove(i){
    ripples[i].style.opacity = "0";
    xi=0;
    break;
+   }
   }
-  setTimeout(ripm,((i+1)*4000));
-  }
-  ripm();
+  setInterval(ripm,((i+1)*100)+1000);
 }
 
 ripmove(0);
