@@ -250,13 +250,13 @@ function ripmove(i){
   case 0:  
    ripples[i].style.width = "0vw";
    ripples[i].style.height = "0vw";
-   ripples[i].style.opacity = "1";
+   ripples[i].style.opacity = "0.6";
    xi++;
    break;
   case 1:
    ripples[i].style.opacity = "0";
-   ripples[i].style.width = "50vw";
-   ripples[i].style.height = "50vw";
+   ripples[i].style.width = "30vw";
+   ripples[i].style.height = "30vw";
    xi++;
    break;
   case 2:

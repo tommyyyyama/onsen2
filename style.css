@@ -46,7 +46,7 @@ section{
   position:relative;
   z-index: 10;
   width: 100%;
-  height: 150vh;
+  height: auto;
 }
 
 #loading{
@@ -234,7 +234,7 @@ nav a:hover{
   position:relative;
 }
 #caption *{
-  transition-duration: 6s;
+  transition-duration: 3s;
   filter:blur(20px);
 }
 #caption>p>img:nth-child(1){
@@ -308,22 +308,22 @@ nav a:hover{
 #ripples1{
   border-radius: 50%;
   top:10vh;
-  right:5vw;
+  right:30vw;
 }
 #ripples2{
   border-radius: 50%;
-  top:70vh;
-  left:20vw;
+  top:50vh;
+  left:33vw;
 }
 #ripples3{
   border-radius: 50%;
-  top:130vh;
-  right:10vw;
+  top:90vh;
+  right:36vw;
 }
 #ripples4{
   border-radius: 50%;
-  top:190vh;
-  left:10vw;
+  top:130vh;
+  left:40vw;
 }
 
 
@@ -425,7 +425,8 @@ h3{
 
 #pricelist{
   background:navy;
-  height: 190vh;
+  height: auto;
+  padding-bottom: 8vh;
 }
 #pricelist h2{
   color: white;
@@ -463,7 +464,7 @@ h3{
 
 #fecilities{
   background:gray;
-  height: 100vh;
+  height: auto;
 }
 #fecilities ul{
   width:58vw;
@@ -488,25 +489,23 @@ h3{
   transition-duration: 1s;
 }
 #fecilities>div{
-  position:relative;
-  width:75vw;
+  width:80vw;
   margin:0 auto;
+  justify-content: space-evenly;
 }
 #fecilities>div p{
   font-size: 1vw;
-  position: absolute;
   display: block;
 }
 #fecilities>div>p:nth-child(1){
   width:40vw;
 }
 #fecilities>div>p:nth-child(2){
-  left:45vw;
   color:white;
   width:30vw;
 }
 .feon{
-  display: block;
+  display: flex;
 }
 .feoff{
   display: none;
@@ -562,7 +561,7 @@ h3{
 
 #question{
   margin:0;
-  padding:2vh 0;
+  padding:0;
   background:#949593;
 }
 .qoff{
@@ -574,27 +573,23 @@ h3{
   transition-duration: 1s;
 }
 #qtab{
-  position:relative;
-  height:14vh;
+  display: flex;
+  justify-content: center;
+  height: 10vh;
+  padding: 1vh 0;
 }
 #qtab>h2{
-  position:absolute;
-  left:25vw;
   width:50vw;
-  height:10vh;
+  position:static;
   -webkit-writing-mode: horizontal-tb;
   -ms-writing-mode: horizontal-tb;
   writing-mode: horizontal-tb;;
-  font-size:2.2vw;
-  letter-spacing: 1.2vw;
-  margin-bottom: 4vh;
-  padding-bottom: 1vh;
+  letter-spacing: 0;
+  line-height: 9vh;
 }
 #qtab svg{
   width:2vw;
-  position:absolute;
-  left:78vw;
-  top:-1vh;
+  padding-left: 2vw;
 }
 #question form{
   color:navy;
