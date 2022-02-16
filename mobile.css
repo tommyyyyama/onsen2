@@ -33,7 +33,7 @@ h3{
 header {
   background:lightgray;
   width: 100%;
-  height: 100vh;
+  height: 120vh;
   overflow: hidden;
   position:relative;
   z-index: 10;
@@ -71,20 +71,20 @@ section{
 #logo{
   position:fixed;
   z-index:100;
-  top:1.5vh;
-  left:0.5vw;
+  top:1vh;
+  left:2vw;
 }
 #logo img{
-  width:18vw;
+  width:30vw;
 }
 #menubtn{
-  width:18vw;
-  height:18vw;
+  width:20vw;
+  height:25vw;
   min-width:40px;
   min-height:40px;
   position:fixed;
-  top:1.5vh;
-  right:2vw;
+  top:0;
+  right:3vw;
   z-index:101;
   cursor: pointer;
 }
@@ -104,9 +104,10 @@ nav{
   transition-duration: 0.5s;
 }
 nav>ul{
-  height:100vh;
+  height:85vh;
   list-style: none;
   display: flex;
+  margin-top:15vh;
   flex-direction: column;
   justify-content: space-evenly;
   position:relative;
@@ -142,7 +143,7 @@ nav a:hover{
 }
 
 .toppic{
-  position:relative;
+  position:absolute;
   top:50vh;
   width:100vw;
   height:50vh;
@@ -163,11 +164,9 @@ nav a:hover{
 
 .text{
   z-index:4;
-  position: absolute;
-  top:6vh;
-  left:25vw;
-  width:50vw;
-  height:30vh;
+  margin:22vh auto 8vh auto;
+  width:100vw;
+  height:20vh;
   text-align: center;
   color: white;
   display: flex;
@@ -177,47 +176,50 @@ nav a:hover{
   opacity:0.8;
 }
 .text h1 img{
-  width:50vw;
+  width:80vw;
 }
 .text p{
-  font-size: 3vw;
+  font-size: 4vw;
 }
 #headerbar{
   width:100%;
-  height:16vw;
-  position:absolute;
-  bottom:50vh;
+  position: absolute;
+  bottom:0;
   display: flex;
-  justify-content: 
+  flex-direction: column;
 }
 #headerbar a{
-  font-size:1vw;
   text-align: center;
   color:white;
   text-decoration:none;
   opacity:1;
-  background:gray;
-  width:33vw;
-  padding:1vw;
+  width:100vw;
   z-index: 50;
-  display: block;
+  height:10vh;
 }
 #pricebtn{
-  line-height:5vw;
+  font-size: 3vw;
+  line-height:6vw;
+  letter-spacing: 2vw;
   vertical-align: middle;
+  background:gray;
+  display: block;
 }
 #accessbtn{
   background:white;
   color:navy;
   line-height:3.6vw;
   vertical-align: middle;
+  background:gray;
+  display: none;
 }
 #eigyou{
-  font-size:1vw;
-  line-height:4vw;
+  font-size:3vw;
+  line-height:6vw;
+  letter-spacing: 2vw;
   display: block;
-  padding:1vh;
-  width:33vw;
+  width:100vw;
+  height:10vh;
   text-align: center;
   vertical-align: top;
   background:navy;
@@ -225,9 +227,16 @@ nav a:hover{
   z-index:50;
 }
 
+#caption video{
+  position:absolute;
+  top:-50vh;
+  z-index:-1;
+  width:100%;
+  height:150%;
+}
 #caption{
   height:auto;
-  background:linear-gradient(lightgray,navy);
+  background:rgb(58,58,142);
   background-blend-mode: screen;
   position:relative;
   padding-top: 12vh;
@@ -252,7 +261,7 @@ nav a:hover{
 
 #caption>p:nth-child(1){
   text-align: center;
-  color:navy;
+  color:lightgreen;
   font-size: 6vw;
   letter-spacing: 2vw;
   line-height: 10vw;
@@ -477,7 +486,7 @@ h3{
   margin-bottom: 4vh;
 }
 #fecilities li{
-  font-size: 3vw;
+  font-size: 3.4vw;
   padding:1vw;
   width:42vw;
   margin:0 auto;
@@ -503,6 +512,7 @@ h3{
   height:70vw;
 }
 #fecilities>div>p:nth-child(2){
+  font-size: 3vw;
   color:white;
   width:90vw;
 }
@@ -656,6 +666,6 @@ footer p{
 }
 
 footer iframe{
-  width:80vw;
-  height:80vw;
+  width:0;
+  height:0;
 }
