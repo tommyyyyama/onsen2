@@ -5,14 +5,15 @@ const loadimg = document.querySelector("#loading img");
 let x=0;
 let flag=true;
 
-// function loadrotate(){
-//   if(flag){
-//   x+=1;
-//   loadimg.style.transform = "rotate("+x+"deg)";
-//   requestAnimationFrame(loadrotate);
-//   }
-// }
-// loadrotate();
+//loading画面　logo回し
+function loadrotate(){
+  if(flag){
+  x+=1;
+  loadimg.style.transform = "rotate("+x+"deg)";
+  requestAnimationFrame(loadrotate);
+  }
+}
+loadrotate();
 
 document.ready =()=>{
   loading.style.display = "block";
@@ -125,7 +126,8 @@ eigyou.innerHTML = year+"年"+month+"月"+date+"日("+week[weeknum]+")<br>本日
       //        console.log("縦スクロール：" + window.scrollY);
      //});
  (function(){
-  const caption = document.querySelectorAll("#caption>p");
+  const caption = document.querySelectorAll("#caption>ul>li");
+  console.log(caption);
     
     window.addEventListener('scroll', function(){
         if(250<window.scrollY){
@@ -207,10 +209,5 @@ Qtri.onclick=()=>{
 }
 }());
 
-
-
-//#captionのheight取得、リサイズ
-let qtab = document.getElementById("qtab").clientHeight;
-let form = document.getElementByTagName("form")[0].clientHeight;
 
 
