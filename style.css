@@ -525,6 +525,8 @@ h3{
 }
 #fecilities>div>p:nth-child(1){
   width:40vw;
+  display: flex;
+  overflow: hidden;
 }
 #fecilities>div>p:nth-child(2){
   color:white;
@@ -543,6 +545,7 @@ h3{
 #fecilities img{
   width:40vw;
   height:30vw;
+  transition-duration: 1s;
 }
 #fecilities p{
   height:40vw;

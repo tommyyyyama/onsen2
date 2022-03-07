@@ -14,7 +14,6 @@ function loadrotate(){
   }
 }
 loadrotate();
-
 document.ready =()=>{
   loading.style.display = "block";
 }
@@ -24,7 +23,6 @@ window.onload =()=>{
   flag=!flag;
 }
 }());
-
 
 //メニュートグル＆メニューボタンアニメの処理
 (function(){
@@ -36,7 +34,6 @@ const hammenu = document.querySelectorAll("#hammenu path");
 const hamg = document.querySelectorAll("#hammenu g");
 const nali = document.getElementsByTagName("a");
 let flag = true;
-
 function menubtnclick(){
 if(flag){
   nav[0].style.zIndex ="100";
@@ -64,20 +61,17 @@ else{
 };
 flag = !flag;
 };
-
 menubtn.onclick = menubtnclick;
 for(let i=0;i<nali.length;i++){
 if(i<5){
 nali[i].onclick= menubtnclick;
 }
 }
-
 logo.onclick =()=>{
 if(flag==false){
 menubtnclick();
 }
 }
-
 }());
 
 
@@ -112,22 +106,20 @@ let month = day.getMonth()+1;
 let date = day.getDate();
 let weeknum =day.getDay();
 const week =["日","月","火","水","木","金","土"]; 
-eigyou.innerHTML = year+"年"+month+"月"+date+"日("+week[weeknum]+")<br>本日の営業時間<br>9:00～23:00";
+eigyou.innerHTML = year+"年"+month+"月"+date+"日("+week[weeknum]+")<br>本日の営業時間　9:00～23:00";
 
 }());
 
 
-
+//スクロール数値チェッカー
+     // window.addEventListener('scroll', function(){
+     //          console.log("横スクロール：" + window.scrollX);
+     //         console.log("縦スクロール：" + window.scrollY);
+     // });
 
 //#captionのスクロール処理
-     //スクロール数値チェッカー
-     // window.addEventListener('scroll', function(){
-       //        console.log("横スクロール：" + window.scrollX);
-      //        console.log("縦スクロール：" + window.scrollY);
-     //});
  (function(){
   const caption = document.querySelectorAll("#caption>ul>li");
-  console.log(caption);
     
     window.addEventListener('scroll', function(){
         if(250<window.scrollY){
@@ -144,7 +136,6 @@ const newsli = document.querySelectorAll("#news li");
 const newsview = document.querySelector("#newsview");
 const newsp = document.querySelectorAll("#newsview p");
 let flag=true;
-
 for(let i=0;i<newsli.length;i++){
   newsli[i].onclick =()=>{
     newsview.style.display ="block";
@@ -174,7 +165,6 @@ for(let i=0;i<newsli.length;i++){
 (function(){
   const btn= document.querySelectorAll("#fecilities li");
   const facdiv = document.querySelectorAll("#fecilities div");
-
   for(let i=0;i<btn.length;i++){
     btn[i].onclick= function(){
       for(let j=0;j<facdiv.length;j++){
